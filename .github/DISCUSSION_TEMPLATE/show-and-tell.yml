@@ -1,0 +1,9 @@
+title: "[Show] "
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you build?
+      description: The device, the image or service and version, and what it does. Videos and screenshots welcome.
+    validations:
+      required: true

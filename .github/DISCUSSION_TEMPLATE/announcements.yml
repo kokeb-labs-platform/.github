@@ -1,0 +1,19 @@
+body:
+  - type: markdown
+    attributes:
+      value: Announcements are posted by maintainers. Say what changed, which repositories it affects and what to do.
+  - type: textarea
+    id: what
+    attributes:
+      label: What changed
+    validations:
+      required: true
+  - type: input
+    id: repos
+    attributes:
+      label: Repositories and versions
+      placeholder: kb-pulsar main
+  - type: textarea
+    id: action
+    attributes:
+      label: What users should do

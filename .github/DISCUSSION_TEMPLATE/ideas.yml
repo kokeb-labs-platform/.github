@@ -1,0 +1,14 @@
+title: "[Idea] "
+labels: [enhancement]
+body:
+  - type: input
+    id: area
+    attributes:
+      label: Repository or component
+      placeholder: kb-pulsar
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do that you cannot do now?
+    validations:
+      required: true

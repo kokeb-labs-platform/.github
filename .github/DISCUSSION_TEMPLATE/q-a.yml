@@ -1,0 +1,19 @@
+title: "[Q&A] "
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Ask how to use Pulsar, Nebula, the device agent or an app. A defect you can reproduce goes in an issue in that
+        repository.
+  - type: input
+    id: repo
+    attributes:
+      label: Repository and version
+      placeholder: kb-pulsar, tag or commit
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true

@@ -1,0 +1,29 @@
+name: Bug report
+description: Something in Pulsar, Nebula, the device agent or an app does not work as documented.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Commands, configuration and the device or image involved. No keys or real device identities.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options: [Build or CI, Emulator, Real device, Cloud or console, Not sure]
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Version and environment
+      description: Repository version or commit, image or release, device or board, browser for the console.
