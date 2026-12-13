@@ -31,14 +31,15 @@ The platform is layered so product applications do not have to reimplement contr
 | Embedded Linux | [**embedded-linux-primer**](https://github.com/kokeb-labs-platform/embedded-linux-primer) | A public, source-first learning path plus private hardened-device work |
 | Fleet | Private | Device identity, signed releases, staged rollouts, console and API |
 
-Authorized members can use the private organization inventory for repository-level detail; this public page intentionally describes
-the architecture without disclosing private repository names or implementation scope.
+Authorized members can use the private organization inventory for repository-level detail. This public page
+intentionally describes the architecture without disclosing private repository names or implementation scope.
 
 ### Nefas controller boundary
 
-The Nefas controller repository owns plant identification, models, controller requirements, verification evidence and a versioned
-controller bundle. Its application and hardware layers own the independent platform gates, fail-safe actuation and hardware
-integration. Simulation, SIL and host tests are not hardware validation; the private repositories state the bench work still required.
+The Nefas controller repository owns plant identification, models, controller requirements, verification evidence and
+a versioned controller bundle. Its application and hardware layers own the independent platform gates, fail-safe
+actuation and hardware integration. Simulation, SIL and host tests are not hardware validation; the private
+repositories state the bench work still required.
 
 > **Early days.** Most repositories here are private while they are prepared for release; authorized members can open them.
 > Nothing here is certified for regulated use, and a host or simulation result is never presented as device validation.
