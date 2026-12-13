@@ -1,3 +1,1 @@
-# CLAUDE.md
-
-Read [AGENTS.md](AGENTS.md); it holds the rules for this repository. Nothing here overrides it.
+@AGENTS.md

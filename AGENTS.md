@@ -4,7 +4,7 @@
 and pull request template that every repository in `kokeb-labs-platform` inherits.
 
 Agents working here or in any platform repository follow the Kokeb Labs
-[agent rules](https://github.com/kokeb-labs/.github/blob/main/standards/agents.md). Read them first.
+[agent rules](https://github.com/kokeb-labs/handbook/blob/main/docs/standards/agents.md). Read them first.
 
 ## This repository
 

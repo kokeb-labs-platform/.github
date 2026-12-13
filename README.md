@@ -18,6 +18,9 @@ Labs Platform. Repositories in the organization inherit them.
 Settings are applied from `kokeb-labs/.github` (`org/kokeb_org.py`). Enterprise rules (rulesets, Actions policy,
 security configurations) come from `kokeb-labs/enterprise`.
 
+The profile's repository map is updated when a repository is added, transferred, renamed or materially changes scope. Repository
+descriptions and visibility are settings: propose those in settings-as-code rather than editing them from this repository.
+
 ## Checks
 
 ```sh
