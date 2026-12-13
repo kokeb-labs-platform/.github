@@ -19,15 +19,29 @@ This is where Kokeb Labs devices come to life: the software a connected device r
 fleet of them, and the firmware of our own products. It builds on the drivers and boards from the rest of the
 ecosystem.
 
-| | |
-| --- | --- |
-| **Pulsar** | An embedded Linux for devices that have to be secure and easy to update |
-| **Nebula** | The fleet cloud: device identity, updates and a console to see it all |
-| **Probe** | The small agent that joins a Pulsar device to Nebula (on its way) |
-| [**kb-core**](https://github.com/kokeb-labs-platform/kb-core) | The firmware core our microcontroller products are built on |
+## What lives here
 
-> **Early days.** Most repositories here are private while they are prepared for release; members of the
-> organization can open them. Nothing here is certified for any regulated use.
+The platform is layered so product applications do not have to reimplement contracts, boot safety or device foundations.
+
+| Layer | Repositories | Responsibility and current evidence |
+| --- | --- | --- |
+| Shared MCU foundation | [**kb-core**](https://github.com/kokeb-labs-platform/kb-core), `kb-contracts`, `kb-boot` | C++20 runtime, generated wire/controller contracts, and signed update/rollback foundations; host-tested unless a repository says otherwise |
+| Nefas | `app-nefas`, `hal-nefas`, `nefas-controller-mbd` | Application and safety roles, STM32H747 hardware abstraction, and the model-based insufflation controller; controller migration and hardware evidence remain under review |
+| Vortex | `app-vortex`, `hal-vortex` | Motor-node application and ESP32-C6 hardware abstraction; host-only scaffolds today |
+| Plexus | `hal-plexus` | ESP32-S3 valve-controller board description; no implementation yet |
+| Embedded Linux | `kb-pulsar`, [**embedded-linux-primer**](https://github.com/kokeb-labs-platform/embedded-linux-primer) | Hardened Yocto platform and a public, source-first learning path |
+| Fleet | `kb-nebula` | Device inventory, signed releases, staged rollouts, console and API on AWS |
+
+Private repository names are shown here so members have one map; their contents remain visible only to authorized members.
+
+### Nefas controller boundary
+
+`nefas-controller-mbd` owns plant identification, models, controller requirements, verification evidence and a versioned controller
+bundle. `app-nefas` and `hal-nefas` own the independent platform gates, fail-safe actuation and hardware integration. Simulation,
+SIL and host tests are not hardware validation; the repositories state the bench work still required.
+
+> **Early days.** Most repositories here are private while they are prepared for release; authorized members can open them.
+> Nothing here is certified for regulated use, and a host or simulation result is never presented as device validation.
 
 ## The ecosystem
 
