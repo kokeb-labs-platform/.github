@@ -15,19 +15,41 @@
 
 ## Hello from Platform
 
-This is where Kokeb Labs devices come to life: the software a connected device runs, the cloud that looks after a
-fleet of them, and the firmware of our own products. It builds on the drivers and boards from the rest of the
-ecosystem.
+This is where Kokeb Labs devices come to life. Platform holds the software a connected device runs, the cloud that
+looks after a whole fleet of them, and a free course that teaches how it all fits together. It builds on the open
+drivers and boards from the rest of the ecosystem.
 
-| | |
-| --- | --- |
-| **Pulsar** | An embedded Linux for devices that have to be secure and easy to update |
-| **Nebula** | The fleet cloud: device identity, updates and a console to see it all |
-| **Probe** | The small agent that joins a Pulsar device to Nebula (on its way) |
-| [**kb-core**](https://github.com/kokeb-labs-platform/kb-core) | The firmware core our microcontroller products are built on |
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/kokeb-labs-platform/.github/main/profile/img/platform-flow.phone.dark.svg">
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/kokeb-labs-platform/.github/main/profile/img/platform-flow.phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kokeb-labs-platform/.github/main/profile/img/platform-flow.dark.svg">
+  <img src="https://raw.githubusercontent.com/kokeb-labs-platform/.github/main/profile/img/platform-flow.svg"
+    alt="From learning to a fleet in the field. Learn with the Embedded Linux Primer, which leads into Pulsar. On the
+    device, Pulsar runs on application processors and kb-core on microcontrollers. Probe, on its way, joins each
+    Pulsar device to its fleet. In the cloud, Nebula shows every device and rolls out signed updates in waves."
+    width="100%">
+</picture>
 
-> **Early days.** Most repositories here are private while they are prepared for release; members of the
-> organization can open them. Nothing here is certified for any regulated use.
+## What lives here
+
+| Project | What it is | Today |
+| --- | --- | --- |
+| [**Embedded Linux Primer**](https://github.com/kokeb-labs-platform/embedded-linux-primer) | A free course: build an embedded Linux board from source, every command explained. The way in to Pulsar | Public · text CC BY 4.0, code MIT |
+| [**kb-core**](https://github.com/kokeb-labs-platform/kb-core) | The firmware core our microcontroller products build on: one way to start, check and run every chip driver | Public · MIT · release candidate |
+| **Pulsar** | An embedded Linux for devices that have to stay secure and be easy to update | Being prepared for release · Apache-2.0 |
+| **Nebula** | The fleet cloud: see every device, know what it runs, and move fleets to a new release safely | Being prepared for release · Apache-2.0 |
+| **Probe** | The small agent that joins a Pulsar device to Nebula | On its way |
+
+> **Early days.** Pulsar and Nebula are private while they are prepared for release; members of the organization can
+> open them. Nothing here is certified for any regulated use.
+
+## Start here
+
+1. **Learn the stack.** Work through the [Embedded Linux Primer](https://github.com/kokeb-labs-platform/embedded-linux-primer):
+   a board's whole Linux, built by hand, one readable step at a time.
+2. **Bring up a microcontroller.** Try [kb-core](https://github.com/kokeb-labs-platform/kb-core) with a driver from
+   [Drivers](https://github.com/kokeb-labs-drivers) on your own computer.
+3. **Follow Pulsar and Nebula.** Watch this page: they open here when they are ready.
 
 ## The ecosystem
 

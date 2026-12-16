@@ -6,6 +6,7 @@ Labs Platform. Repositories in the organization inherit them.
 | Path | What |
 | --- | --- |
 | `profile/README.md` | The organization page (shown only while this repository is public) |
+| `profile/img/`, `tools/platform_figures.py` | The page's figures and the script that draws them (`python3 tools/platform_figures.py`) |
 | `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `GOVERNANCE.md`, `SECURITY.md`, `SUPPORT.md`, `TRADEMARKS.md` | Community files |
 | `.github/ISSUE_TEMPLATE/`, `.github/DISCUSSION_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md` | Forms and templates |
 | `.github/CODEOWNERS`, `.github/dependabot.yml` | Default reviewers and dependency updates |

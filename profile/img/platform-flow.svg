@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1176" height="414" viewBox="0 0 1176 414" role="img" aria-labelledby="platform-flow-title platform-flow-desc" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="platform-flow-title">From learning to a fleet in the field</title>
+<desc id="platform-flow-desc">Four steps from left to right. Learn: the Embedded Linux Primer teaches how a board's Linux is built and leads into Pulsar. On the device: Pulsar, an embedded Linux for application processors, and kb-core, a firmware core for microcontrollers. Agent: Probe, on its way, runs on each Pulsar device and joins it to its fleet. In the cloud: Nebula, which shows every device, ships signed updates and rolls them out in waves.</desc>
+<defs><marker id="platform-flow-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7C8798"/></marker></defs>
+<rect x="0.5" y="0.5" width="1175" height="413" rx="16" fill="#FFFFFF" stroke="#E2E7EE"/>
+<text x="32" y="44" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#7A360E">KOKEB LABS PLATFORM</text>
+<text x="32" y="77.3" font-size="26" font-weight="700" fill="#0E1726">From learning to a fleet in the field</text>
+<text x="32" y="103.8" font-size="15" fill="#566070">Learn the stack, build the device, then look after every unit from one place.</text>
+<rect x="32" y="119.8" width="1112" height="1" rx="0" fill="#E2E7EE"/>
+<rect x="32" y="137.8" width="236" height="246.2" rx="14" fill="#EAF2FF" stroke="#BCD2F9" stroke-width="1.2"/>
+<rect x="324" y="137.8" width="236" height="246.2" rx="14" fill="#E6F6F4" stroke="#A6DCD5" stroke-width="1.2"/>
+<rect x="616" y="137.8" width="236" height="246.2" rx="14" fill="#FFF5E3" stroke="#F1CF93" stroke-width="1.2"/>
+<rect x="908" y="137.8" width="236" height="246.2" rx="14" fill="#F3EEFF" stroke="#D5C5FA" stroke-width="1.2"/>
+<path d="M260 224.6 L340 224.6" fill="none" stroke="#7C8798" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#platform-flow-arrow)"/>
+<path d="M552 224.6 L580 224.6 Q588 224.6 588 232.6 L588 226 Q588 234 596 234 L632 234" fill="none" stroke="#7C8798" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#platform-flow-arrow)"/>
+<path d="M844 234 L924 234" fill="none" stroke="#7C8798" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#platform-flow-arrow)"/>
+<text x="48" y="162.8" font-size="13" font-weight="700" fill="#1E429F">LEARN</text>
+<rect x="44" y="180.8" width="212" height="87.6" rx="10" fill="#FFFFFF" stroke="#738093" stroke-width="1"/>
+<rect x="44" y="188.8" width="4" height="71.6" rx="2" fill="#2563EB"/>
+<text x="64" y="207.6" font-size="15" font-weight="700" fill="#0E1726">Embedded Linux Primer</text>
+<text x="64" y="232.4" font-size="13" fill="#2B3442">build a board's Linux by hand</text>
+<text x="64" y="251.2" font-size="13" fill="#2B3442">free and open</text>
+<text x="340" y="162.8" font-size="13" font-weight="700" fill="#0B5F59">ON THE DEVICE</text>
+<rect x="336" y="180.8" width="212" height="87.6" rx="10" fill="#FFFFFF" stroke="#738093" stroke-width="1"/>
+<rect x="336" y="188.8" width="4" height="71.6" rx="2" fill="#0B7A72"/>
+<text x="356" y="207.6" font-size="15" font-weight="700" fill="#0E1726">Pulsar</text>
+<text x="356" y="232.4" font-size="13" fill="#2B3442">embedded Linux for</text>
+<text x="356" y="251.2" font-size="13" fill="#2B3442">application processors</text>
+<rect x="336" y="282.4" width="212" height="87.6" rx="10" fill="#FFFFFF" stroke="#738093" stroke-width="1"/>
+<rect x="336" y="290.4" width="4" height="71.6" rx="2" fill="#0B7A72"/>
+<text x="356" y="309.2" font-size="15" font-weight="700" fill="#0E1726">kb-core</text>
+<text x="356" y="334" font-size="13" fill="#2B3442">firmware core for</text>
+<text x="356" y="352.8" font-size="13" fill="#2B3442">microcontrollers</text>
+<text x="632" y="162.8" font-size="13" font-weight="700" fill="#8A3C0B">AGENT</text>
+<rect x="628" y="180.8" width="212" height="106.4" rx="10" fill="#FFFFFF" stroke="#738093" stroke-width="1"/>
+<rect x="628" y="188.8" width="4" height="90.4" rx="2" fill="#C26A05"/>
+<text x="648" y="207.6" font-size="15" font-weight="700" fill="#0E1726">Probe</text>
+<text x="648" y="232.4" font-size="13" fill="#2B3442">joins each Pulsar</text>
+<text x="648" y="251.2" font-size="13" fill="#2B3442">device to its fleet</text>
+<text x="648" y="270" font-size="13" font-style="italic" fill="#566070">on its way</text>
+<text x="924" y="162.8" font-size="13" font-weight="700" fill="#5B21B6">IN THE CLOUD</text>
+<rect x="920" y="180.8" width="212" height="106.4" rx="10" fill="#FFFFFF" stroke="#738093" stroke-width="1"/>
+<rect x="920" y="188.8" width="4" height="90.4" rx="2" fill="#7C3AED"/>
+<text x="940" y="207.6" font-size="15" font-weight="700" fill="#0E1726">Nebula</text>
+<text x="940" y="232.4" font-size="13" fill="#2B3442">see every device</text>
+<text x="940" y="251.2" font-size="13" fill="#2B3442">ship signed updates</text>
+<text x="940" y="270" font-size="13" fill="#2B3442">roll out in waves</text>
+<rect x="278.071" y="214.4" width="35.8578" height="20.4" rx="10.2" fill="#FFFFFF"/>
+<text x="296" y="228.92" font-size="12" font-weight="500" text-anchor="middle" fill="#566070">into</text>
+<rect x="568.03" y="219.1" width="39.9406" height="20.4" rx="10.2" fill="#FFFFFF"/>
+<text x="588" y="233.62" font-size="12" font-weight="500" text-anchor="middle" fill="#566070">runs</text>
+<rect x="852.092" y="223.8" width="55.8156" height="20.4" rx="10.2" fill="#FFFFFF"/>
+<text x="880" y="238.32" font-size="12" font-weight="500" text-anchor="middle" fill="#566070">reports</text>
+</svg>
