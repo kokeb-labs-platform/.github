@@ -19,15 +19,30 @@ This is where Kokeb Labs devices come to life: the software a connected device r
 fleet of them, and the firmware of our own products. It builds on the drivers and boards from the rest of the
 ecosystem.
 
-| | |
-| --- | --- |
-| **Pulsar** | An embedded Linux for devices that have to be secure and easy to update |
-| **Nebula** | The fleet cloud: device identity, updates and a console to see it all |
-| **Probe** | The small agent that joins a Pulsar device to Nebula (on its way) |
-| [**kb-core**](https://github.com/kokeb-labs-platform/kb-core) | The firmware core our microcontroller products are built on |
+## What lives here
 
-> **Early days.** Most repositories here are private while they are prepared for release; members of the
-> organization can open them. Nothing here is certified for any regulated use.
+The platform is layered so product applications do not have to reimplement contracts, boot safety or device foundations.
+
+| Layer | Public entry point | Responsibility and current evidence |
+| --- | --- | --- |
+| Shared MCU foundation | [**kb-core**](https://github.com/kokeb-labs-platform/kb-core) | C++20 runtime plus private contract and safe-update foundations; host-tested unless a repository says otherwise |
+| Product firmware | Private | Applications, safety roles, hardware abstraction and controller integration, separated at explicit interfaces |
+| Controller MBD | Private | Plant identification, model-based controllers, requirements, verification evidence and versioned bundles |
+| Embedded Linux | [**embedded-linux-primer**](https://github.com/kokeb-labs-platform/embedded-linux-primer) | A public, source-first learning path plus private hardened-device work |
+| Fleet | Private | Device identity, signed releases, staged rollouts, console and API |
+
+Authorized members can use the private organization inventory for repository-level detail. This public page
+intentionally describes the architecture without disclosing private repository names or implementation scope.
+
+### Nefas controller boundary
+
+The Nefas controller repository owns plant identification, models, controller requirements, verification evidence and
+a versioned controller bundle. Its application and hardware layers own the independent platform gates, fail-safe
+actuation and hardware integration. Simulation, SIL and host tests are not hardware validation; the private
+repositories state the bench work still required.
+
+> **Early days.** Most repositories here are private while they are prepared for release; authorized members can open them.
+> Nothing here is certified for regulated use, and a host or simulation result is never presented as device validation.
 
 ## The ecosystem
 
